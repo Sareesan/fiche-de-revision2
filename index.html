@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RevisionAI | Révision Intelligente ✨</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Auth Modal -->
+    <div id="modal-container" class="hidden"></div>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container"></div>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo" data-page="home">
+                <div class="logo-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <span>RevisionAI</span>
+            </div>
+
+            <nav id="main-nav">
+                <ul class="nav-links">
+                    <li><button class="nav-item active" data-page="home"><i class="fas fa-home"></i> Accueil</button>
+                    </li>
+                    <li><button class="nav-item" data-page="profile"><i class="fas fa-user-circle"></i> Profil</button>
+                    </li>
+                    <li><button class="nav-item tab-special" data-page="generate-fiche" data-color="violet"><i
+                                class="fas fa-file-alt"></i> Fiche</button></li>
+                    <li><button class="nav-item tab-special" data-page="generate-mm" data-color="orange"><i
+                                class="fas fa-project-diagram"></i> Carte</button></li>
+                    <li><button class="nav-item" data-page="points"><i class="fas fa-star"></i> Points</button></li>
+                    <li><button class="nav-item" data-page="premium"><i class="fas fa-crown"></i> 👑 Pass
+                            Premium</button></li>
+                    <li><button class="nav-item" data-page="reviews"><i class="fas fa-comment-dots"></i> Avis</button>
+                    </li>
+                </ul>
+            </nav>
+
+            <button class="btn-auth" id="auth-trigger" onclick="ui.openAuthModal()">
+                <i class="fas fa-user"></i> <span>Connexion</span>
+            </button>
+        </div>
+    </header>
+
+    <main id="app-content">
+        <!-- Content injected here -->
+    </main>
+
+    <footer class="container">
+        <p>&copy; 2025 RevisionAI • Apprendre plus vite, mieux retenir.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+</body>
+
+</html>
